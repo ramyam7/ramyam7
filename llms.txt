@@ -72,7 +72,7 @@ Consultancy building mobility, SaaS and EdTech products for North American clien
 
 - [Cherrydeck: Making two million photos findable with AI](https://www.maryinproduct.com/#cherrydeck): blind LLM evaluation, human-in-the-loop tagging, taxonomy redesign and SEO; +500K organic views.
 - [CherryPics: Proving people would pay before building the platform](https://www.maryinproduct.com/#cherrypics): concierge MVP, evidence-based pricing and a paywall test; 0 to 260 early customers and +30% conversion.
-- [Samin Yoga Plus: Turning a content library into a discoverable subscription product](https://www.maryinproduct.com/#samin): 12-part platform evaluation with launch gates, 20,000-account migration, taxonomy and discovery architecture, activation and habit features, and SEO for the high-value Teacher Training offer; 76% mobile plays, +73% weekly viewers, 2.5x completed classes.
+- [Samin Yoga Plus: From a video library to a product built for discovery, engagement and growth](https://www.maryinproduct.com/#samin): 12-part platform evaluation with launch gates, 20,000-account migration, taxonomy and discovery architecture, activation and habit features, and SEO for the high-value Teacher Training offer; 76% mobile plays, +73% weekly viewers, 2.5x completed classes.
 
 ## Skills
 
