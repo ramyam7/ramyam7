@@ -33,4 +33,4 @@ CV: https://www.maryinproduct.com/Maryam_Mohammadi_Resume.pdf
 - M1 Tribe: mobile learning platform and admin panel, built end to end.
 - Rekab: demand-responsive transport platform for cities (passenger app, driver app, management panel).
 - KO Fitness: fitness app and coach admin panel.
-- Vibes Only: owned the product end to end, from client discovery sessions, market research and value proposition through ideation, prototyping, build and go-to-market.
+- Vibes Only: product lead owning strategy through launch; led client discovery and market research, set the value proposition and product direction, led the team through ideation, prototyping and build, and owned the go-to-market launch.
