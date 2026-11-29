@@ -1,0 +1,31 @@
+# Maryam Mohammadi
+
+> Senior Product Manager based in Berlin with about seven years of experience in B2C growth, conversion and experimentation, applied AI, marketplaces and subscription products. Works in English and Persian. Open to Senior Product Manager roles in Berlin, hybrid or remote.
+
+Website: https://maryinproduct.com
+
+## Summary
+
+- Most recent role: Senior Product Manager at Cherrydeck, a B2B creative marketplace (03/2022 to 05/2026), as the sole PM reporting directly to the CEO.
+- Current role: Consulting Product Lead at Samin Yoga Plus, a Persian-language yoga subscription platform (since June 2026).
+- Earlier: Product work at 6th Solution, a digital product consultancy (2020 to 2022).
+- Strengths: experimentation, conversion, LLM evaluation, AI product delivery, 0 to 1 validation, subscription growth, habit and retention features, SEO.
+
+## Case studies
+
+- [Cherrydeck: Making two million photos findable with AI](https://maryinproduct.com/#cherrydeck): Ran a blind evaluation of eight model variants from OpenAI, Google, Anthropic and Meta, scored on reusability, consistency, richness, accuracy and cost efficiency; Gemini was selected for production. Shipped AI tagging across 2M+ creator assets with a human-in-the-loop review interface (seven tag categories), removed about 40% of the taxonomy after session replay research, and turned tagged clusters into indexable pages. Results: 500K incremental organic views validated with holdout cohorts, about 35% shorter buyer discovery cycle.
+- [CherryPics: Proving people would pay before building the platform](https://maryinproduct.com/#cherrypics): A new subscription product at Cherrydeck for curated visuals. Validated demand with a concierge MVP, community seeding and clearer licensing terms, while deliberately deferring billing dashboards and automated matching. Results: 0 to 260 paying customers and a 30% conversion lift.
+- [Samin Yoga Plus: From a video library to a daily practice](https://maryinproduct.com/#samin): Led a 12-part platform evaluation and an API migration of 20,000+ accounts, 700+ classes and 100+ course assets to native iOS, Android and web apps. Added beginner onboarding, journaling, scheduling and streaks, and built SEO for the $789 Teacher Training offer. Results: 76% of plays on mobile within two weeks, +73% weekly active viewers week over week, 2.5x completed classes, Teacher Training keywords moved from outside Google's top 200 to positions 2 to 6.
+
+## Other results at Cherrydeck
+
+- Automated lead handling with n8n, cutting sales response time from five days to one.
+- Reframed the platform's core KPI, roughly doubling lead-to-project conversion.
+- Rebuilt the design-to-engineering handoff, raising sprint completion by 40%.
+
+## Earlier work at 6th Solution
+
+- M1 Tribe: mobile learning platform and admin panel, built end to end.
+- Rekab: demand-responsive transport platform for cities (passenger app, driver app, management panel).
+- KO Fitness: fitness app and coach admin panel.
+- Analyzer: social media management and analytics dashboard.
