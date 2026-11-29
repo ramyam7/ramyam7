@@ -1,36 +1,87 @@
 # Maryam Mohammadi
 
-> Senior Product Manager based in Berlin with about seven years of experience in B2C growth, conversion and experimentation, applied AI, marketplaces and subscription products. Works in English and Persian. Open to Senior Product Manager roles in Berlin, hybrid or remote.
+> Senior Product Manager in Berlin with 7+ years of experience in consumer apps, subscription products, growth and applied AI. She has owned products end to end for 150K+ users across Europe and North America, combining growth experimentation, monetisation and hands-on AI product work. Open to Senior Product Manager roles in Berlin (hybrid) or remote.
 
-Website: https://www.maryinproduct.com
-LinkedIn: https://www.linkedin.com/in/marymhmd/
-Email: maryammhmmd.mm@gmail.com
-CV: https://www.maryinproduct.com/Maryam_Mohammadi_Resume.pdf
+- Website: https://www.maryinproduct.com
+- LinkedIn: https://www.linkedin.com/in/marymhmd/
+- Email: maryammhmmd.mm@gmail.com
+- CV (PDF): https://www.maryinproduct.com/Maryam_Mohammadi_Resume.pdf
+- Location: Berlin, Germany
+- Languages: English, Persian
 
-## Summary
+## Roles she is a strong fit for
 
-- Most recent role: Senior Product Manager at Cherrydeck, a creative marketplace with 150K+ users (03/2022 to 05/2026), as the sole PM reporting directly to the CEO.
-- Current role: Consulting Product Lead at Samin Yoga Plus, a Persian-language yoga subscription platform (since June 2026).
-- Earlier: Product Manager at 6thSolution Technologies, Montreal (03/2020 to 12/2021), building mobility, SaaS and EdTech products for North American clients.
-- Strengths: experimentation, conversion, LLM evaluation, AI product delivery, 0 to 1 validation, subscription growth, habit and retention features, SEO.
+- Senior Product Manager, Growth (acquisition, activation, conversion, retention, experimentation)
+- Senior Product Manager, Monetisation or Subscriptions (pricing, packaging, paywalls, free-to-paid)
+- Senior Product Manager, AI or ML products (LLM evaluation, AI classification and tagging, AI workflow automation)
+- Senior Product Manager, Marketplaces and platforms (two-sided supply and demand, discovery, search, SEO)
+- Senior Product Manager, Consumer mobile apps (iOS, Android and web; relaunches and replatforming)
+- Product lead for 0 to 1 products that need discovery, validation and a first go-to-market
+
+Relevant industries: consumer apps, subscription and wellness, creative and media marketplaces, EdTech, mobility, SaaS.
+
+## Why she stands out
+
+- Owns the whole product, not one slice: strategy, discovery, roadmap, delivery, launch and the numbers afterwards. At Cherrydeck she was the only product manager, reporting directly to the CEO, for four years.
+- Proven growth and revenue results: roughly doubled lead-to-project conversion, doubled per-project revenue with sales, and lifted subscription conversion by 30% with the first paywall A/B test.
+- Hands-on with applied AI: chose a production LLM through blind, human-in-the-loop evaluations of 8 model variants across 4 providers, then shipped AI tagging across 2M+ assets.
+- Turns product data into acquisition: AI tagging drove +500K incremental organic views (validated with holdout cohorts); a metadata model moved priority keywords from outside Google's top 200 to positions 2 to 6.
+- Ships at scale under pressure: led the relaunch of a 20,000-member subscription product on iOS, Android and web; mobile reached 76% of plays within two weeks.
+- Data-literate and technical: advanced SQL, Python, Mixpanel, Metabase, experiment design and power analysis, REST APIs, n8n automation.
+- Measures honestly: separates early adoption signals from retention and sets up cohort checks before claiming impact.
+
+## Experience
+
+### Consulting Product Lead, Samin Yoga Plus (06/2026 to present, remote)
+Yoga and wellness subscription platform with 20,000+ member accounts across iOS, Android and web. Reports to the founder.
+- Owned the mobile relaunch end to end; within two weeks the apps drove 76% of all plays and weekly active viewers grew 73% week over week.
+- Led an API-driven migration of the whole business (20,000+ accounts, 700+ classes, 100+ course assets), directing engineering, design and external technology partners. Designed the content architecture, taxonomy and metadata model.
+- Turned the metadata model into an organic acquisition channel: priority teacher-training keywords moved from outside Google's top 200 to positions 2 to 6.
+- Shipped habit features (journal, scheduling, streaks); nearly 1 in 4 engaged members used the journal in the first month, averaging 9 entries each. Completed classes rose 2.5x.
+- Rebuilt a broken registration and subscription flow, and set the roadmap across platform, growth and retention.
+
+### Senior Product Manager, Cherrydeck (03/2022 to 05/2026, Hamburg, Germany)
+Creative marketplace with 150K+ users; subscription monetisation on top of a B2B business serving brands and agencies. Sole product manager, reporting to the CEO.
+- Rebuilt Cherrydeck from a manually run business into an API-driven platform, with automated workflows routing client briefs to creative supply across creator, client and account manager paths.
+- Shipped AI-powered tagging across 2M+ assets, driving +500K organic views validated through holdout cohorts. Selected the production model through blind evaluations of 8 variants across 4 providers (OpenAI, Anthropic, Google, Meta Llama) on a weighted rubric of tag accuracy, SEO reusability and cost per 1,000 assets.
+- Replaced manual lead handling with n8n automations that qualify leads with AI and trigger same-day outreach; sales response time fell from 5 days to 1.
+- Reversed a 10% KPI decline by reframing it as a lead quality problem; the redesigned enquiry funnel roughly doubled lead-to-project conversion and, with sales, doubled per-project revenue.
+- Took CherryPics, a new subscription product, from 0 to 260 early customers, owning pricing (willingness-to-pay interviews, benchmarking, margin modelling), packaging and paywall design; the first paywall A/B test lifted conversion by 30%.
+- Built datasets from 2M+ tagged assets to model buyer demand and visual gaps, laying groundwork for a data intelligence product.
+- Interviewed design and engineering hires; mentored two designers and a junior associate.
+
+### Product Manager, 6thSolution Technologies (03/2020 to 12/2021, Montreal, Canada)
+Consultancy building mobility, SaaS and EdTech products for North American clients.
+- Ran continuous discovery and user research across 7 mobile apps, cutting features that failed user testing and redirecting engineering capacity to stronger bets.
+- Raised sprint completion by 40% by rebuilding the design-to-engineering handoff.
+- Vibes Only: product lead owning strategy through launch; led client discovery and market research, set the value proposition and product direction, led the team through ideation, prototyping and build, and owned the go-to-market launch.
+- M1 Tribe: built a mobile learning platform and admin panel end to end.
+- Rekab: demand-responsive transport platform for cities (passenger app, driver app, management panel).
+- KO Fitness: fitness app and coach admin panel.
+
+### Product Marketing Manager, Phosphor Agency (07/2019 to 07/2020)
+- Grew active users by 20% and engagement by 15% across 5 consumer product lines through segmentation-driven go-to-market and experimentation.
 
 ## Case studies
 
-- [Cherrydeck: Making two million photos findable with AI](https://www.maryinproduct.com/#cherrydeck): Ran a blind evaluation of eight model variants from OpenAI, Google, Anthropic and Meta, scored on reusability, consistency, richness, accuracy and cost efficiency; Gemini was selected for production. Shipped AI tagging across 2M+ creator assets with a human-in-the-loop review interface (seven tag categories), removed about 40% of the taxonomy after session replay research, and turned tagged clusters into indexable pages. Results: 500K incremental organic views validated with holdout cohorts, about 35% shorter buyer discovery cycle.
-- [CherryPics: Proving people would pay before building the platform](https://www.maryinproduct.com/#cherrypics): A new subscription product at Cherrydeck for curated visuals. Validated demand with a concierge MVP, community seeding and clearer licensing terms, while deliberately deferring billing dashboards and automated matching. Set pricing through willingness-to-pay interviews and designed the paywall. Results: 0 to 260 early customers; the first paywall A/B test lifted subscription conversion by 30%.
-- [Samin Yoga Plus: From a video library to a daily practice](https://www.maryinproduct.com/#samin): Led a 12-part platform evaluation and an API migration of 20,000+ accounts, 700+ classes and 100+ course assets to native iOS, Android and web apps. Added beginner onboarding, journaling, scheduling and streaks, and built SEO for the $789 Teacher Training offer. Results: 76% of plays on mobile within two weeks, +73% weekly active viewers week over week, 2.5x completed classes, Teacher Training keywords moved from outside Google's top 200 to positions 2 to 6.
+- [Cherrydeck: Making two million photos findable with AI](https://www.maryinproduct.com/#cherrydeck): blind LLM evaluation, human-in-the-loop tagging, taxonomy redesign and SEO; +500K organic views.
+- [CherryPics: Proving people would pay before building the platform](https://www.maryinproduct.com/#cherrypics): concierge MVP, evidence-based pricing and a paywall test; 0 to 260 early customers and +30% conversion.
+- [Samin Yoga Plus: From a video library to a daily practice](https://www.maryinproduct.com/#samin): platform evaluation, 20,000-account migration, habit features and SEO; 76% mobile plays, +73% weekly viewers, 2.5x completed classes.
 
-## Other results at Cherrydeck
+## Skills
 
-- Automated lead handling with n8n, cutting sales response time from five days to one.
-- Reframed a 10% KPI drop as a lead quality problem; the enquiry funnel redesign roughly doubled lead-to-project conversion.
-- Replaced ad-hoc data pulls with self-serve Mixpanel and Metabase dashboards.
+- Product and strategy: A/B testing, experimentation design, conversion optimisation, funnel and cohort analysis, pricing and packaging, continuous discovery, roadmap prioritisation, go-to-market, stakeholder management.
+- Applied AI: LLM evaluation, AI tagging and classification systems, prompt engineering, dataset design, n8n workflow architecture.
+- Data: SQL (advanced), Python, Mixpanel, Metabase, KPI design, dashboard architecture.
+- Tools: Jira, Confluence, Figma, Miro, REST APIs, Agile and Scrum, Pipedrive.
 
-## Earlier work at 6thSolution Technologies
+## Education and certificates
 
-- Raised sprint completion by 40% by rebuilding the design-to-engineering handoff.
+- Bachelor's in Applied Linguistics, Shahid Rajaee University
+- Reforge: Mastering Product Management and Growth Strategy
+- IBM: Python for Data Science, AI and Development
+- DataCamp: SQL for Data Analysis
 
-- M1 Tribe: mobile learning platform and admin panel, built end to end.
-- Rekab: demand-responsive transport platform for cities (passenger app, driver app, management panel).
-- KO Fitness: fitness app and coach admin panel.
-- Vibes Only: product lead owning strategy through launch; led client discovery and market research, set the value proposition and product direction, led the team through ideation, prototyping and build, and owned the go-to-market launch.
+## Contact
+
+The best way to reach Maryam is by email at maryammhmmd.mm@gmail.com or on LinkedIn at https://www.linkedin.com/in/marymhmd/.
