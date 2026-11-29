@@ -30,7 +30,7 @@ Relevant industries: consumer apps, subscription and wellness, creative and medi
 - Data-literate and technical: advanced SQL, Python, Mixpanel, Metabase, experiment design and power analysis, REST APIs, n8n automation.
 - Works across B2B and B2C: at Cherrydeck she ran product for a business selling to brands and agencies through a sales-led funnel (lead qualification, enquiry-to-project conversion, per-project revenue, CRM automation), alongside a consumer subscription product. At 6thSolution she worked directly with client organisations, including city transport officials for a B2G mobility platform.
 - Aligns many stakeholders: she has turned CEO, founder, sales, marketing, customer experience and executive goals into one roadmap, directed in-house engineering and design alongside external technology partners and agencies, and run discovery sessions with client stakeholders.
-- Builds for the long term, not just launches: her Cherrydeck results were built and sustained over four years, from the platform rebuild to the AI system and the revenue funnel. At Samin Yoga Plus she treats launch metrics as early signals and has set up 30- and 90-day cohort tracking to measure retention properly.
+- Builds for the long term, not just launches: her Cherrydeck results were built and sustained over four years, from the platform rebuild to the AI system and the revenue funnel. At Samin Yoga Plus she treats launch metrics as early signals and has set up cohort tracking, starting at 30 days, to measure retention properly.
 - Measures honestly: separates early adoption signals from retention and sets up cohort checks before claiming impact.
 
 ## Experience
@@ -40,7 +40,7 @@ Yoga and wellness subscription platform with 20,000+ member accounts across iOS,
 - Owned the mobile relaunch end to end; within two weeks the apps drove 76% of all plays and weekly active viewers grew 73% week over week.
 - Led an API-driven migration of the whole business (20,000+ accounts, 700+ classes, 100+ course assets), directing engineering, design and external technology partners. Designed the content architecture, taxonomy and metadata model.
 - Turned the metadata model into an organic acquisition channel: priority teacher-training keywords moved from outside Google's top 200 to positions 2 to 6.
-- Shipped habit features (journal, scheduling, streaks); nearly 1 in 4 engaged members used the journal in the first month, averaging 9 entries each. Completed classes rose 2.5x. These are early post-launch results; 30- and 90-day retention cohorts are being tracked.
+- Shipped habit features (journal, scheduling, streaks); nearly 1 in 4 engaged members used the journal in the first month, averaging 9 entries each. Completed classes rose 2.5x. These are early post-launch results; retention cohorts are being tracked from 30 days onward.
 - Rebuilt a broken registration and subscription flow, and set the roadmap across platform, growth and retention.
 
 ### Senior Product Manager, Cherrydeck (03/2022 to 05/2026, Hamburg, Germany)
