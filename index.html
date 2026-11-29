@@ -103,6 +103,7 @@ footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--rule);font-siz
 .facts dd{margin:0}
 .case h2{font-size:clamp(24px,2.6vw,30px);margin:48px 0 18px}
 .case h3{font-size:20px;margin:30px 0 10px}
+.case h3 .num{font-size:15px;color:var(--muted);margin-right:10px;letter-spacing:.06em}
 .meta-line{font-family:Marcellus,Georgia,serif;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:8px}
 .dims{margin:0 0 1.1em;padding-left:20px}
 .dims li{margin-bottom:10px}
@@ -310,45 +311,97 @@ td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:t
       <li><b>260</b><span>early customers, from zero</span></li>
       <li><b>30%</b><span>higher subscription conversion from the first paywall A/B test</span></li>
     </ul>
-    <div class="next"><span class="caps">Next case study</span><a class="title" href="#samin">Samin Yoga Plus: from a content library to a daily practice</a></div>
+    <div class="next"><span class="caps">Next case study</span><a class="title" href="#samin">Samin Yoga Plus: from a video library to a product built for growth</a></div>
   </div>
 </article>
 
 <article class="view" id="v-samin">
   <div class="narrow case">
     <a class="caps back" href="#work">← All work</a>
-    <h1>Samin Yoga Plus</h1>
-    <p class="lead">Helping people turn a library of yoga classes into a practice they keep coming back to</p>
-    <p class="meta-line">Consulting Product Lead · June 2026 to present</p>
+    <h1>From a video library to a product built for discovery, engagement and growth</h1>
+    <p class="lead">Samin Yoga Plus had more than 20,000 registered member accounts and a library of 700+ yoga classes. But its digital experience wasn't keeping pace with the business. A fragile legacy platform, fragmented content discovery and a heavy reliance on one subscription offer limited the product's potential.</p>
+    <p>As Consulting Product Lead, I led the product transformation across iOS, Android and web. I set product direction, evaluated platform capabilities, rebuilt the content architecture and redesigned key member journeys. The goal was to establish a scalable product foundation that could support better discovery, more consistent engagement and new acquisition opportunities.</p>
+    <dl class="facts">
+      <div><dt>Company</dt><dd>Samin Yoga Plus, yoga and wellness subscription platform</dd></div>
+      <div><dt>Role</dt><dd>Consulting Product Lead</dd></div>
+      <div><dt>Timeline</dt><dd>June 2026 to present</dd></div>
+      <div><dt>Scope</dt><dd>Product strategy, platform evaluation, migration, information architecture, content discovery, member experience, engagement and growth</dd></div>
+    </dl>
 
-    <h2>A relaunch, not just a migration</h2>
-    <p>When I joined, Samin Yoga Plus had more than 20,000 member accounts and over 700 classes, but the product was being held back by its platform. Right-to-left layouts broke, calendar links didn't work, we had little control over SEO and the registration page was unreliable. Almost all revenue came from a single membership.</p>
-    <p>The business needed a new platform. I saw it as a chance to rethink the whole product, so I led the relaunch across iOS, Android and web, from platform strategy and content architecture through to engagement and organic growth.</p>
-    <p>Choosing the platform was the riskiest decision, so I didn't want to make it from feature lists and sales demos. I built a 12-part evaluation that scored every requirement on how important it was to the business, how confident we could be that the vendor would deliver it, and how much manual work it would create for the team. Critical requirements became launch gates, and I kept what vendors had confirmed separate from what they had only promised. That gave the founder a clear view of the trade-offs before we committed to VidApp.</p>
-    <p>From there I led the API migration of 20,000+ accounts, 700+ classes and 100+ course assets onto the new native apps, working with engineering, design and the platform's own team.</p>
-    <!-- PHOTO: paste a screenshot figure here, for example the new app home screen:
+    <!-- PHOTO: to add a screenshot here, upload it to the images folder and paste this, changing the file name and caption:
     <figure class="shot"><img src="images/your-file.jpg" alt="Short description"><figcaption>Caption under the image</figcaption></figure>
     -->
 
-    <h2>One structure for the app and for Google</h2>
-    <p>Members had hundreds of classes in front of them but no good way to find the right one. The content wasn't structured in a way that could support search, filtering or being found on Google.</p>
-    <p>So I designed a new taxonomy and metadata model across classes, courses, bundles and subscription tiers. Inside the app, it powers search, filters and browsing, so members can find a class by what they need that day. Outside the app, the same structure shapes the website, its SEO metadata and its landing pages. Rather than treating the catalogue and SEO as two separate projects, I made them share one framework.</p>
-    <p>That paid off with Teacher Training. At $789, compared with $120 for a year's membership, it was by far the most valuable thing the business sold, yet it had no real presence in search. I prioritised it with dedicated landing pages built on the new taxonomy. Our target searches moved from outside Google's top 200 to positions 2 to 6.</p>
-    <!-- PHOTO: paste a screenshot figure here, for example search filters or a Teacher Training page. -->
+    <h2>The challenge</h2>
+    <p>The business had built a substantial content offering and an established membership base, but its product infrastructure and experience were limiting what it could do next.</p>
+    <h3>A platform that constrained the experience</h3>
+    <p>The legacy platform had limitations in right-to-left layouts, calendar integrations and SEO control. The registration experience was also broken, creating friction before new visitors could even become members.</p>
+    <h3>A content library without a coherent discovery system</h3>
+    <p>Hundreds of classes and courses were available, but the underlying content structure wasn't designed to support meaningful search, filtering or consistent discovery across the product and website.</p>
+    <h3>A business with limited acquisition opportunities</h3>
+    <p>Almost all revenue came from one membership offer: $11.99 per month or $120 per year. Higher-value Teacher Training programmes existed, but didn't have a dedicated organic acquisition strategy.</p>
+    <p class="quote">The challenge wasn't simply to replace the platform. It was to rethink the product foundation and connect technology, content, member experience and business growth.</p>
 
-    <h2>From browsing to practising</h2>
-    <p>Members tended to browse the library rather than practise. I wanted to shorten the distance between joining, finding the right class and actually rolling out the mat, especially for beginners.</p>
-    <p>I rebuilt the sign-up flow and gave new members a clear place to start: a 30-day beginner programme, and a way to find classes by how much time they have and what they want to work on. To help practice become a habit, I chose to configure what the platform already offered rather than build from scratch: scheduled classes with reminders, a practice journal, streaks and badges. That kept our development time for the things only we could build.</p>
-    <!-- PHOTO: paste a screenshot figure here, for example the beginner programme or the journal. -->
+    <h2>Product direction and execution</h2>
 
-    <h2>What happened</h2>
-    <p>Within two weeks of launch, <strong>76% of all plays</strong> were happening on the new mobile apps and <strong>weekly active viewers grew 73%</strong> week over week. <strong>Completed classes rose 2.5×</strong> in the second week, and members went from zero scheduled sessions to 24.</p>
-    <p>In the first month, 26 of 109 active members used the journal and wrote 234 entries between them. It's an encouraging start, but early adoption isn't the same as retention, so I set up a 30-day comparison between members who journal and similarly active members who don't.</p>
+    <h3><span class="num">01</span> Established platform direction and managed migration risk</h3>
+    <p>I created a structured 12-part evaluation rubric to assess VidApp against the business's requirements and determine whether the platform was ready to support the migration. Instead of relying on feature availability or vendor assurances, the framework evaluated each requirement across three dimensions:</p>
+    <ul class="dims">
+      <li><strong>Business importance:</strong> how critical the capability was to operations, revenue, retention or brand credibility.</li>
+      <li><strong>Delivery confidence:</strong> whether the vendor had fully delivered the requirement, partially supported it or left it unverified.</li>
+      <li><strong>Manual effort:</strong> the amount of configuration and ongoing operational work the team would need to take on.</li>
+    </ul>
+    <p>I also introduced explicit launch gates, making sure migration-critical requirements met a minimum readiness threshold before proceeding. Estimated costs were clearly separated from confirmed vendor quotes. This gave the business a structured way to assess trade-offs, identify risks and make informed migration decisions.</p>
+    <p>One deliberate trade-off was accepting a known limitation around custom right-to-left controls to keep the relaunch on schedule.</p>
+    <p>I then led the API-based migration of 20,000+ member accounts, 700+ classes and 100+ course assets to native iOS, Android and web applications.</p>
 
-    <h2>Other bits and bobs</h2>
-    <p>Alongside the relaunch I moved email marketing to Brevo, which suited a free list of 20,000 contacts far better on cost, and cleaned up bounced addresses to repair deliverability.</p>
-    <p>Looking back, I'd do two things differently. I'd make data export and exit terms part of the contract before implementation starts, because owning your data is a strategic decision, not a technical detail. And I'd set up baseline measurement for registration, free-to-paid conversion and retention before launch, so the impact is even easier to prove.</p>
-    <p>The biggest lesson for me: a platform migration is a chance to rethink the product, not just move it somewhere new.</p>
+    <h3><span class="num">02</span> Built a content architecture connecting discovery and SEO</h3>
+    <p>The existing content library needed more than better categories. It needed a consistent information architecture that could support how members searched for content, how the product organised it and how search engines indexed it.</p>
+    <p>I designed a new content taxonomy and metadata model spanning classes, courses, bundles and subscription tiers. The same underlying structure supported two connected discovery systems:</p>
+    <ul class="dims">
+      <li><strong>In-product discovery:</strong> the taxonomy established consistent content attributes and relationships, creating the foundation for more meaningful search, filtering and browsing. Members could discover practices based on their interests, goals and available time.</li>
+      <li><strong>Search and organic discovery:</strong> I extended the content structure into the website's information architecture, SEO metadata and indexable landing pages. This connected the product catalogue with search-engine discovery instead of treating the website and app as separate content systems.</li>
+    </ul>
+    <p>The result was a reusable content architecture that could support a growing catalogue, improve discoverability and create more direct paths from search intent to relevant offerings.</p>
+
+    <h3><span class="num">03</span> Repositioned the member experience around activation</h3>
+    <p>With a more capable platform and structured content catalogue in place, I focused on reducing the distance between joining, finding a relevant class and starting a practice. I prioritised improvements to the first-time member journey:</p>
+    <ul class="dims">
+      <li>Rebuilt the registration and sign-up flow.</li>
+      <li>Introduced a 30-day beginner programme to provide a structured starting point for new practitioners.</li>
+      <li>Added filters to help members find practices by duration and personal goals.</li>
+      <li>Introduced a short in-app guide to make the product easier to navigate.</li>
+    </ul>
+    <p>The objective was to move the experience beyond passive video browsing towards guided practice.</p>
+
+    <h3><span class="num">04</span> Introduced habit-building mechanisms without overengineering</h3>
+    <p>I wanted to make consistent practice a more integral part of the product, but didn't want to introduce unnecessary custom development. I evaluated existing platform capabilities and prioritised configuration over custom builds where it made sense, including:</p>
+    <ul class="dims">
+      <li>Scheduled practice sessions and reminders.</li>
+      <li>Journaling and personal notes.</li>
+      <li>Habit tracking and practice streaks.</li>
+      <li>Achievement badges.</li>
+    </ul>
+    <p>This approach allowed us to introduce new engagement mechanisms while keeping development effort focused on more differentiated product needs. Scheduled sessions grew from zero to 24 in the second week after launch, an early signal that members were adopting structured practice.</p>
+
+    <h3><span class="num">05</span> Connected content discovery to acquisition and monetisation</h3>
+    <p>I identified Teacher Training as a strategic opportunity to expand the product's organic acquisition potential. With a $789 course price compared with $120 for an annual membership, it represented a significantly higher-value offering.</p>
+    <p>Rather than starting with generic membership keywords, I prioritised search pages around Teacher Training and aligned them with the new content architecture. The shared taxonomy connected website landing pages, search metadata and in-app content categories, creating a more coherent path from search intent to relevant courses. This established a search-led acquisition channel for an offering that previously had limited organic visibility.</p>
+
+    <h2>Results and early impact</h2>
+    <p>The relaunch delivered measurable changes in platform adoption, member activity and organic visibility.</p>
+    <ul class="results">
+      <li><b>76%</b><span>of plays on the new mobile apps within two weeks of launch</span></li>
+      <li><b>+73%</b><span>weekly active viewers, week over week following the relaunch</span></li>
+      <li><b>2.5×</b><span>completed classes in the second week</span></li>
+      <li><b>0 → 24</b><span>scheduled sessions after the relaunch</span></li>
+      <li><b>Top 200 → 2 to 6</b><span>Google positions for targeted Teacher Training searches</span></li>
+    </ul>
+    <h3>Measuring engagement beyond adoption</h3>
+    <p>In the first month, 26 of 109 active members used journaling and generated 234 entries. Rather than interpreting feature adoption as proof of improved retention, I treated this as an early engagement signal and established a 30-day comparison between journaling users and similarly active members who didn't use the feature. This created a more disciplined approach to evaluating whether new engagement mechanisms were influencing member behaviour.</p>
+
+    <h2>Supporting the business beyond the product</h2>
+    <p>The transformation also included operational improvements that affected the economics and sustainability of the subscription business. I moved email marketing to Brevo, reassessing the cost structure for a free contact list of 20,000 members, and cleaned up bounced addresses to address deliverability issues. These improvements supported the broader goal of making the product and its supporting operations more sustainable.</p>
 
     <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrydeck">Cherrydeck: making two million photos findable</a></div>
   </div>
