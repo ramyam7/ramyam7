@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maryam Mohammadi</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet, editorial, personal: modelled on jennyatkins.me
+   IDEA a well-set personal letterhead: white paper, one ink, generous margins
+   PICTURE none beyond type; a portrait goes in the hero once supplied
+   COLOUR white ground, deep navy ink, one softer navy for body text, hairline rules
+   TYPE Marcellus headings, Cormorant Garamond italic standfirsts, Lato body
+   LAYOUT narrow centred column for intros; heading left, text right for sections; one column on phones */
+:root{color-scheme:light;--bg:#ffffff;--ink:#1a1f2d;--text:#3a4157;--muted:#6b7183;--rule:#e3e5ea;--soft:#f3f5f7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--text);font:300 17.5px/1.75 Lato,"Helvetica Neue",Arial,sans-serif;letter-spacing:.01em;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;color:var(--ink);margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,54px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:22px}
+p{margin:0 0 1.1em}
+p:last-child{margin-bottom:0}
+strong{font-weight:700;color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+header.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;box-sizing:content-box;max-width:1040px;margin:0 auto;padding:22px max(5vw,16px)}
+.caps{font-family:Marcellus,Georgia,serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+header.top .l{justify-self:start}
+header.top .r{justify-self:end}
+.caps:hover{text-decoration:underline;text-underline-offset:5px}
+main{padding:0 max(5vw,16px)}
+.narrow{max-width:760px;margin:0 auto}
+.wide{max-width:1040px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);align-items:center;padding:clamp(48px,8vw,104px) 0 clamp(48px,7vw,88px)}
+.hero h1{margin-bottom:28px}
+.portrait{margin:0;aspect-ratio:4/5;width:100%;max-width:380px;justify-self:end;background:var(--soft);border:1px solid var(--rule);display:grid;grid-template-rows:1fr auto;place-items:center;padding:28px 28px 18px}
+.portrait{position:relative;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot{margin:32px 0 36px}
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.shot figcaption{font-size:14.5px;color:var(--muted);margin-top:10px}
+.portrait svg{width:52%;fill:none;stroke:#c3c8d2;stroke-width:2}
+.portrait figcaption{font-family:Marcellus,Georgia,serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.intro-col p.small{font-size:16px;color:var(--muted)}
+.earlier .sub{font-size:16px;color:var(--muted);margin-top:14px;max-width:34ch}
+.lead{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(21px,2.1vw,25px);line-height:1.5;color:var(--ink);margin-bottom:26px}
+.hero p.small{font-size:16px;color:var(--text)}
+.figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:32px 0;margin-bottom:clamp(40px,6vw,80px)}
+.figures div{display:grid;gap:4px}
+.figures b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:clamp(28px,3vw,38px);color:var(--ink);line-height:1.1;white-space:nowrap}
+.figures span{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px clamp(32px,6vw,96px);padding:clamp(40px,6vw,72px) 0;border-bottom:1px solid var(--rule)}
+.row:last-of-type{border-bottom:0}
+.entry+.entry{margin-top:36px;padding-top:36px;border-top:1px solid var(--rule)}
+.entry h3{margin-bottom:6px}
+.entry .role{font-size:15px;color:var(--muted);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:var(--ink);color:#fff;font-family:Marcellus,Georgia,serif;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;margin-top:8px}
+.btn:hover{background:#343c56}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.line:hover{background:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+footer{padding:28px max(5vw,16px) 40px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted);text-align:center}
+.view{display:none}
+.view.on{display:block}
+.case{padding:clamp(32px,6vw,72px) 0 clamp(48px,7vw,96px)}
+.back{display:inline-block;margin-bottom:clamp(28px,5vw,56px)}
+.case h1{margin-bottom:24px}
+.facts{display:grid;gap:8px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:20px 0;margin:8px 0 48px;font-size:16px}
+.facts div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px}
+.facts dt{font-family:Marcellus,Georgia,serif;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);padding-top:4px}
+.facts dd{margin:0}
+.case h2{font-size:clamp(24px,2.6vw,30px);margin:48px 0 18px}
+.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:44px;margin-bottom:22px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;font-family:Marcellus,Georgia,serif;font-size:22px;color:var(--ink)}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin:0;padding:0;list-style:none}
+.results li{border-top:1px solid var(--rule);padding-top:14px}
+.results b{display:block;font-family:Marcellus,Georgia,serif;font-weight:400;font-size:30px;color:var(--ink);line-height:1.15;white-space:nowrap}
+.results span{font-size:15.5px}
+.quote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:22px;line-height:1.5;color:var(--ink);border-left:1px solid var(--ink);padding-left:22px;margin:8px 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th{text-align:left;font-family:Marcellus,Georgia,serif;font-weight:400;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);padding:10px 12px 10px 0;border-bottom:1px solid var(--ink)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.next{margin-top:64px;padding-top:32px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.next a.title{font-family:Marcellus,Georgia,serif;font-size:24px;color:var(--ink);text-decoration:none}
+.next a.title:hover{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.portrait{justify-self:start;max-width:240px}.row{grid-template-columns:minmax(0,1fr)}.figures{grid-template-columns:repeat(2,minmax(0,1fr))}.results{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header.top{grid-template-columns:auto 1fr auto}header.top .mid{font-size:12px;letter-spacing:.14em;text-align:center}.caps{font-size:12px;letter-spacing:.14em}.facts div{grid-template-columns:minmax(0,1fr);gap:0}table{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="caps l" href="#work">Work</a>
+  <a class="caps mid" href="#home">Maryam Mohammadi</a>
+  <a class="caps r" href="#contact">Contact</a>
+</header>
+
+<main>
+<div class="view" id="v-home">
+  <section class="wide hero" id="home">
+    <div class="intro">
+      <h1>Hi, I'm Maryam.</h1>
+      <p class="lead">I'm a Senior Product Manager who helps products that have stalled start growing again. Over seven years in B2C growth, conversion and experimentation, I've shipped AI that people trust, MVPs that answer the right question, and features that bring members back.</p>
+      <p class="small">Most recently I was the sole PM at Cherrydeck, a creative marketplace, reporting directly to the CEO. Today I'm Consulting Product Lead at Samin Yoga Plus. I'm based in Berlin and work in English and Persian.</p>
+    </div>
+    <!-- PORTRAIT: upload your photo to the repository as images/portrait.jpg and it appears here automatically. -->
+    <figure class="portrait" aria-label="Portrait">
+      <img src="images/portrait.jpg" alt="Maryam Mohammadi" data-optional>
+      <svg viewBox="0 0 120 150" aria-hidden="true"><circle cx="60" cy="56" r="22"/><path d="M18 150c0-30 19-50 42-50s42 20 42 50"/></svg>
+      <figcaption>Portrait placeholder</figcaption>
+    </figure>
+  </section>
+
+  <div class="wide" id="work">
+    <div class="figures" aria-label="Selected results">
+      <div><b>2M+</b><span>creator assets tagged by an AI pipeline I evaluated and shipped</span></div>
+      <div><b>500K</b><span>incremental organic views, validated with holdout cohorts</span></div>
+      <div><b>0 → 260</b><span>paying customers for a new subscription product</span></div>
+      <div><b>+73%</b><span>weekly active viewers after a 20,000-account migration</span></div>
+    </div>
+
+    <section class="row">
+      <h2>Current Work</h2>
+      <div>
+        <div class="entry">
+          <h3>Samin Yoga Plus</h3>
+          <p class="role">Consulting Product Lead, since June 2026</p>
+          <p>I lead product for a Persian-language yoga subscription with 20,000+ member accounts. I moved the business off a fragile legacy platform onto native apps, turned a passive video library into a daily practice, and opened a new revenue line through search.</p>
+          <a class="btn" href="#samin">Read the case study</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="row">
+      <h2>Previous Work</h2>
+      <div>
+        <div class="entry">
+          <h3>Cherrydeck: AI discovery</h3>
+          <p class="role">Senior Product Manager, sole PM reporting to the CEO, 2022 to 2026</p>
+          <p>Cherrydeck had more than two million photos that buyers couldn't find. I ran a blind evaluation of eight AI models, shipped tagging across the whole catalogue with a human review step, and turned the results into pages search engines could index.</p>
+          <a class="btn" href="#cherrydeck">Read the case study</a>
+        </div>
+        <div class="entry">
+          <h3>CherryPics: from zero to 260 customers</h3>
+          <p class="role">Product lead for a new subscription product at Cherrydeck</p>
+          <p>Before building a platform, I tested whether buyers would actually pay for curated visuals. A hand-run MVP, community seeding and clearer licensing took the product from zero to 260 paying customers.</p>
+          <a class="btn" href="#cherrypics">Read the case study</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="row earlier" id="earlier">
+      <div>
+        <h2>Earlier Work</h2>
+        <p class="sub">At 6th Solution, a digital product consultancy, from 2020 to 2022. I rotated across client teams, taking products from research to specification and launch.</p>
+      </div>
+      <div>
+        <div class="entry">
+          <h3>M1 Tribe</h3>
+          <p class="role">Mobile learning platform, built end to end</p>
+          <p>A learning app and admin panel for Rock Thomas's personal development community. Learners work through units and assignments, climb a team leaderboard and share ideas on a discussion board. The admin panel manages the content library, learner progress and push notifications, with coaches grading submissions.</p>
+        </div>
+        <div class="entry">
+          <h3>Rekab</h3>
+          <p class="role">Shared mobility platform for cities</p>
+          <p>A demand-responsive transport platform for cities with little public transport: shared rides, paratransit for people with disabilities, and a digitised taxibus fleet. I worked across three connected products: a passenger app with multimodal trip planning, a driver app, and a management panel where city officials track vehicles live, assign drivers and review a year of trip history.</p>
+        </div>
+        <div class="entry">
+          <h3>KO Fitness</h3>
+          <p class="role">Fitness app and coach admin panel</p>
+          <p>A workout app with a short, step-by-step onboarding, and an admin panel for coaches to manage programmes, workouts, members and payments. I mapped the user flows and specified every screen for both.</p>
+        </div>
+        <div class="entry">
+          <h3>Analyzer</h3>
+          <p class="role">Social media management and analytics</p>
+          <p>A dashboard for scheduling and measuring social media across accounts. I benchmarked Hootsuite's streams and features, then designed the onboarding tutorial and the Instagram integration from early sketches.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="row" id="contact">
+      <h2>Get in Touch</h2>
+      <div>
+        <p>I'm looking for a Senior Product Manager role in Berlin, hybrid or remote, where growth, data and AI meet. I'm always happy to walk through any of this work in more depth.</p>
+        <div class="btns">
+          <a class="btn" href="#contact">Download my CV</a>
+          <a class="btn line" href="#contact">LinkedIn</a>
+          <a class="btn line" href="#contact">Email</a>
+        </div>
+        <p class="note">Contact links not yet connected.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<article class="view" id="v-cherrydeck">
+  <div class="narrow case">
+    <a class="caps back" href="#work">← All work</a>
+    <h1>Making two million photos findable with AI</h1>
+    <p class="lead">Cherrydeck had a huge catalogue earning almost nothing, because buyers and search engines couldn't find what was in it. I built the system that changed that, from choosing the model to designing the screen creators use.</p>
+    <dl class="facts">
+      <div><dt>Company</dt><dd>Cherrydeck, B2B creative marketplace</dd></div>
+      <div><dt>Role</dt><dd>Senior Product Manager, sole PM reporting to the CEO</dd></div>
+      <div><dt>Timeline</dt><dd>03/2022 to 05/2026</dd></div>
+    </dl>
+    <h2>The problem</h2>
+    <p>Creators uploaded their work and tagged it by hand. Tags were sparse and inconsistent, so buyers scrolled for a long time before finding the right photographer, and search engines had almost nothing to index. More inventory wasn't turning into more demand.</p>
+    <!-- PHOTO: to add a screenshot here, upload it to the images folder and paste this, changing the file name and caption:
+    <figure class="shot"><img src="images/your-file.jpg" alt="Short description"><figcaption>Caption under the image</figcaption></figure>
+    -->
+    <h2>What I did</h2>
+    <ol class="steps">
+      <li><strong>Tested models blind before choosing one.</strong> I compared eight model variants from OpenAI, Google, Anthropic and Meta in a scoring tool I built, so reviewers never knew which provider wrote which output. Each was scored on reusability, consistency, richness, accuracy and cost efficiency. Gemini won on accuracy and cost per asset, which mattered at two million assets.</li>
+      <li><strong>Kept people in the loop.</strong> I prototyped a review interface in React where the AI suggests tags across seven categories and the creator confirms them. It also records whether work is AI-generated, and handles bulk uploads quickly.</li>
+      <li><strong>Removed about 40% of the categories.</strong> Session replays showed buyers freezing in front of too many overlapping options. Fewer, clearer tags made results more relevant.</li>
+      <li><strong>Turned tags into pages search engines could index.</strong> Tagged groups of work became landing pages and search filters, so every new upload could bring in new buyers without paid spend.</li>
+    </ol>
+    <h2>Results</h2>
+    <ul class="results">
+      <li><b>500K</b><span>incremental organic views, validated with holdout cohorts</span></li>
+      <li><b>2M+</b><span>assets tagged consistently</span></li>
+      <li><b>~35%</b><span>shorter time for buyers to find the right work</span></li>
+      <li><b>~40%</b><span>fewer categories in the taxonomy</span></li>
+    </ul>
+    <h2>Also at Cherrydeck</h2>
+    <p>I automated lead handling with n8n, cutting sales response time from five days to one. Reframing the platform's core KPI roughly doubled lead-to-project conversion, and rebuilding the handoff between design and engineering raised sprint completion by 40%.</p>
+    <h2>What I'd do differently</h2>
+    <p class="quote">Organic views proved reach. Next time I'd connect them to enquiries and bookings from day one, so the business outcome is as clear as the traffic.</p>
+    <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrypics">CherryPics: from zero to 260 customers</a></div>
+  </div>
+</article>
+
+<article class="view" id="v-cherrypics">
+  <div class="narrow case">
+    <a class="caps back" href="#work">← All work</a>
+    <h1>Proving people would pay before building the platform</h1>
+    <p class="lead">CherryPics grew out of the API work I did on Cherrydeck's content library. Rather than spend months building a platform for unproven demand, I tested the core promise by hand.</p>
+    <dl class="facts">
+      <div><dt>Product</dt><dd>CherryPics, curated visuals on subscription</dd></div>
+      <div><dt>Role</dt><dd>Product lead, from idea to first paying customers</dd></div>
+      <div><dt>Question</dt><dd>Will buyers pay for curation, and come back within 30 days?</dd></div>
+    </dl>
+    <h2>The problem</h2>
+    <p>Custom shoots are slow and expensive, and buyers told us stock libraries rarely had the right image. A fully automated platform for curated visuals was tempting, but building it before anyone had paid would have put months of engineering behind a guess.</p>
+    <!-- PHOTO: to add a screenshot here, upload it to the images folder and paste this, changing the file name and caption:
+    <figure class="shot"><img src="images/your-file.jpg" alt="Short description"><figcaption>Caption under the image</figcaption></figure>
+    -->
+    <h2>What I did</h2>
+    <ol class="steps">
+      <li><strong>Went where buyers already felt the problem.</strong> Instead of ads or SEO, I introduced CherryPics directly in creative buyer communities, which brought in real users fast enough to learn from.</li>
+      <li><strong>Curated by hand.</strong> A simple intake form and manual curation showed whether the value was real before anyone wrote matching code.</li>
+      <li><strong>Fixed licensing, not the product.</strong> Follow-up calls showed buyers weren't hesitating over quality but over commercial usage rights. Clearer licensing terms removed that doubt at checkout.</li>
+      <li><strong>Measured repeat requests, not sign-ups.</strong> Coming back within 30 days was the real sign the problem was solved, so that's what I tracked.</li>
+    </ol>
+    <h2>What I built, and what I left out</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Capability</th><th>Decision</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Community seeding</td><td>Built</td><td>Reach real buyers quickly</td></tr>
+          <tr><td>Hand-run curation</td><td>Built</td><td>Test the value before automating it</td></tr>
+          <tr><td>Clear licensing terms</td><td>Built</td><td>Remove doubt at the moment of payment</td></tr>
+          <tr><td>30-day repeat tracking</td><td>Built</td><td>See whether people come back</td></tr>
+          <tr><td>Self-serve billing dashboard</td><td>Left out</td><td>Expensive, and it taught us nothing before payment was proven</td></tr>
+          <tr><td>Automated matching</td><td>Left out</td><td>Curation rules weren't stable enough to automate yet</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2>Results</h2>
+    <ul class="results">
+      <li><b>260</b><span>paying customers, from zero</span></li>
+      <li><b>30%</b><span>conversion lift</span></li>
+    </ul>
+    <div class="next"><span class="caps">Next case study</span><a class="title" href="#samin">Samin Yoga Plus: from a video library to a daily practice</a></div>
+  </div>
+</article>
+
+<article class="view" id="v-samin">
+  <div class="narrow case">
+    <a class="caps back" href="#work">← All work</a>
+    <h1>From a video library to a daily practice</h1>
+    <p class="lead">Samin Yoga Plus had loyal members and 700+ classes, but a fragile platform, a broken sign-up page and almost all revenue riding on one membership. I moved it onto native apps and rebuilt the experience around practising, not browsing.</p>
+    <dl class="facts">
+      <div><dt>Company</dt><dd>Samin Yoga Plus, Persian-language yoga subscription</dd></div>
+      <div><dt>Role</dt><dd>Consulting Product Lead</dd></div>
+      <div><dt>Since</dt><dd>June 2026</dd></div>
+    </dl>
+    <h2>The problem</h2>
+    <p>The legacy platform broke Persian right-to-left layouts, had broken calendar links and gave no control over SEO. New visitors hit a broken registration page. Members treated the product as a video library rather than a practice, and nearly all revenue came from one membership at $11.99 a month or $120 a year.</p>
+    <!-- PHOTO: to add a screenshot here, upload it to the images folder and paste this, changing the file name and caption:
+    <figure class="shot"><img src="images/your-file.jpg" alt="Short description"><figcaption>Caption under the image</figcaption></figure>
+    -->
+    <h2>What I did</h2>
+    <ol class="steps">
+      <li><strong>Chose the new platform by what could go wrong.</strong> A 12-part evaluation covered right-to-left support, API and webhooks, SEO and habit features. I accepted one known gap, custom right-to-left controls, so we could launch on time.</li>
+      <li><strong>Migrated everything by API.</strong> More than 20,000 accounts, 700+ classes and 100+ course assets moved onto native iOS, Android and web apps.</li>
+      <li><strong>Gave beginners a place to start.</strong> I fixed the sign-up flow and added a "New to yoga?" 30-day programme, a filter to find a practice by time and goal, and a short in-app guide.</li>
+      <li><strong>Used built-in tools before building custom ones.</strong> Journaling, scheduling, streaks and badges were configured, not coded. Scheduled sessions went from 0 to 24 in the second week.</li>
+      <li><strong>Pointed SEO at the most valuable offer.</strong> Teacher Training costs $789, against $120 for a year's membership, so I built its search pages first, with one category structure shared by Google and in-app search.</li>
+    </ol>
+    <h2>Results</h2>
+    <ul class="results">
+      <li><b>76%</b><span>of plays on the new mobile apps within two weeks</span></li>
+      <li><b>+73%</b><span>weekly active viewers, week over week</span></li>
+      <li><b>2.5×</b><span>completed classes in the second week</span></li>
+      <li><b>Page one</b><span>Teacher Training moved from outside Google's top 200 to positions 2 to 6</span></li>
+    </ul>
+    <h2>Being honest about the numbers</h2>
+    <p>26 of 109 active members wrote 234 journal entries in their first month. That's strong early adoption, not proof of retention, so I set up a 30-day check comparing journal users with equally active members who didn't journal. I run these checks with Claude connected to the live analytics, so every figure traces back to its source.</p>
+    <p>I also moved email to Brevo, which doesn't charge per contact, to protect margins on a free list of 20,000, and cleaned up bounces to repair deliverability.</p>
+    <h2>What I'd do differently</h2>
+    <p class="quote">Get data-export and exit terms in writing before launch pressure builds, and measure the sign-up funnel before relaunch so free-to-paid conversion is clean from day one.</p>
+    <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrydeck">Cherrydeck: making two million photos findable</a></div>
+  </div>
+</article>
+</main>
+
+<footer>© 2026 Maryam Mohammadi · Berlin</footer>
+
+<script>
+{
+  document.querySelectorAll('img[data-optional]').forEach(i => {
+    const drop = () => i.remove();
+    i.addEventListener('error', drop);
+    if (i.complete && !i.naturalWidth) drop();
+  });
+  const cases = ['cherrydeck', 'cherrypics', 'samin'];
+  const show = () => {
+    const h = (location.hash || '#home').slice(1);
+    const isCase = cases.includes(h);
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('on'));
+    document.getElementById(isCase ? 'v-' + h : 'v-home').classList.add('on');
+    if (isCase) { window.scrollTo(0, 0); return; }
+    const target = document.getElementById(h);
+    if (target && h !== 'home') target.scrollIntoView(); else window.scrollTo(0, 0);
+  };
+  window.addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
