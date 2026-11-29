@@ -175,7 +175,7 @@ td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:t
       <div>
         <div class="entry">
           <h3>Cherrydeck: AI discovery</h3>
-          <p class="role">Senior Product Manager, sole PM reporting to the CEO, 2022 to 2026</p>
+          <p class="role">Senior Product Manager, reporting to the CEO, 2022 to 2026</p>
           <p>Cherrydeck had more than two million photos that buyers couldn't find. I ran a blind evaluation of eight AI models, shipped tagging across the whole catalogue with a human review step, and turned the results into pages search engines could index.</p>
           <a class="btn" href="#cherrydeck">Read the case study</a>
         </div>
@@ -235,33 +235,96 @@ td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:t
 <article class="view" id="v-cherrydeck">
   <div class="narrow case">
     <a class="caps back" href="#work">← All work</a>
-    <h1>Making two million photos findable with AI</h1>
-    <p class="lead">Cherrydeck had a huge catalogue earning almost nothing, because buyers and search engines couldn't find what was in it. I built the system that changed that, from choosing the model to designing the screen creators use.</p>
+    <h1>Making two million creative assets searchable, and turning marketplace data into intelligence</h1>
+    <p class="lead">Cherrydeck connected brands and agencies with photographers and visual creators. The platform had two valuable sources of data, but neither was being used to its full potential.</p>
+    <p>Creators had uploaded more than two million visual assets to their portfolios, but much of this inventory had sparse or no metadata. Buyers couldn't easily find relevant work, and search engines had little structured information to index.</p>
+    <p>Separately, Cherrydeck managed branded content projects from the first brand brief to creator selection, asset delivery and edit requests. Every stage generated information about what brands wanted, what buyers shortlisted, what they purchased and what needed to change.</p>
+    <p>Reporting to the CEO, I led work across both areas: making the creator inventory searchable through AI and structured metadata, and building datasets from visual assets and marketplace activity to understand buyer demand, identify gaps in creative supply and explore emerging market trends.</p>
     <dl class="facts">
-      <div><dt>Company</dt><dd>Cherrydeck, creative marketplace with 150K+ users, selling to brands and agencies</dd></div>
-      <div><dt>Role</dt><dd>Senior Product Manager, sole PM reporting to the CEO</dd></div>
-      <div><dt>Timeline</dt><dd>03/2022 to 05/2026</dd></div>
+      <div><dt>Company</dt><dd>Cherrydeck, creative marketplace connecting brands and agencies with visual creators; 150K+ users</dd></div>
+      <div><dt>Role</dt><dd>Senior Product Manager, reporting to the CEO</dd></div>
+      <div><dt>Timeline</dt><dd>March 2022 to May 2026</dd></div>
     </dl>
-    <h2>The problem</h2>
-    <p>Creators uploaded their work and tagged it by hand. Tags were sparse and inconsistent, so buyers scrolled for a long time before finding the right photographer, and search engines had almost nothing to index. More inventory wasn't turning into more demand.</p>
-    <h2>What I did</h2>
-    <ol class="steps">
-      <li><strong>Tested models blind before choosing one.</strong> I compared eight model variants from OpenAI, Google, Anthropic and Meta in a scoring tool I built, so reviewers never knew which provider wrote which output. Each was scored on reusability, consistency, richness, accuracy and cost efficiency. Gemini won on accuracy and cost per asset, which mattered at two million assets.</li>
-      <li><strong>Kept people in the loop.</strong> I prototyped a review interface in React where the AI suggests tags across seven categories and the creator confirms them. It also records whether work is AI-generated, and handles bulk uploads quickly.</li>
-      <li><strong>Removed about 40% of the categories.</strong> Session replays showed buyers freezing in front of too many overlapping options. Fewer, clearer tags made results more relevant.</li>
-      <li><strong>Turned tags into pages search engines could index.</strong> Tagged groups of work became landing pages and search filters, so every new upload could bring in new buyers without paid spend.</li>
-    </ol>
-    <h2>Results</h2>
-    <ul class="results">
-      <li><b>500K</b><span>incremental organic views, validated with holdout cohorts</span></li>
-      <li><b>2M+</b><span>assets tagged consistently</span></li>
-      <li><b>~35%</b><span>shorter time for buyers to find the right work</span></li>
-      <li><b>~40%</b><span>fewer categories in the taxonomy</span></li>
+
+    <h2>The problem: valuable inventory, disconnected data</h2>
+    <p>Cherrydeck had two connected problems.</p>
+    <h3>Creator portfolios were difficult to discover</h3>
+    <p>More than two million visual assets had been uploaded, but the files lacked the structured semantic information needed for meaningful discovery. A photograph could be visually rich but still almost invisible to search. Buyers had limited ways to find work by subject, aesthetic, lighting, environment or commercial context. Search engines faced the same problem: without structured descriptions and taxonomy, much of the inventory couldn't be indexed effectively.</p>
+    <h3>Marketplace activity generated data that wasn't being used</h3>
+    <p>The branded content workflow generated thousands of records across different stages:</p>
+    <ul class="dims">
+      <li>Brand briefs and creative requirements.</li>
+      <li>Primary selections.</li>
+      <li>Secondary selections.</li>
+      <li>Purchased content.</li>
+      <li>Edit requests and revisions.</li>
     </ul>
-    <h2>Also at Cherrydeck</h2>
-    <p>When core platform KPIs dropped 10%, I reframed the problem as lead quality rather than lead volume. Redesigning the enquiry funnel roughly doubled lead-to-project conversion. I also automated lead handling with n8n, cutting sales response time from five days to one, and replaced ad-hoc data pulls with self-serve Mixpanel and Metabase dashboards. Alongside the product work, I interviewed design and engineering hires and mentored two designers and a junior associate on discovery and beta programme management.</p>
+    <p>Together, these records showed real buyer preferences and purchasing behaviour. Combined with information extracted from the two-million-asset portfolio, they could reveal the relationship between available creative supply and market demand.</p>
+    <p class="quote">The opportunity was bigger than improving search. It was to make the inventory discoverable and turn the data the marketplace generated into something useful for both brands and photographers.</p>
+
+    <h2>What I did</h2>
+    <h3><span class="num">01</span> Designed a taxonomy for commercial visual discovery</h3>
+    <p>I started by defining what information needed to be extracted from visual assets to make them searchable and commercially useful. The taxonomy covered several dimensions:</p>
+    <ul class="dims">
+      <li>Subject and visual content.</li>
+      <li>Aesthetic and photography style.</li>
+      <li>Lighting.</li>
+      <li>Environment and setting.</li>
+      <li>Commercial context.</li>
+    </ul>
+    <p>The goal wasn't simply to describe what appeared in an image. It was to capture the characteristics buyers use when looking for visual content.</p>
+    <p>I also reviewed the existing category structure using session replay data. Buyers were struggling with overlapping options and too many choices, so I simplified the taxonomy, reducing the number of categories by about 40%. The new structure gave a consistent basis for AI-generated metadata, product discovery, search filters and indexable landing pages.</p>
+
+    <h3><span class="num">02</span> Evaluated AI architectures for tagging at scale</h3>
+    <p>The next challenge was extracting useful metadata from more than two million assets without prohibitive processing costs or latency. Running one heavyweight multimodal model across the whole archive would have been expensive and slow. Lightweight classifiers were more efficient but could miss the commercial nuance needed for useful discovery.</p>
+    <p>I benchmarked eight model variants from OpenAI, Google, Anthropic and Meta, building a blind scoring tool to compare outputs on reusability, consistency, richness, accuracy and cost efficiency. I also evaluated model tiers on precision, recall and throughput to understand where each approach performed best.</p>
+    <p>The evaluation informed a two-stage routed pipeline that balanced semantic quality with processing efficiency, rather than relying on one heavyweight model for every asset.</p>
+
+    <h3><span class="num">03</span> Turned creator uploads into searchable, indexable inventory</h3>
+    <p>With the taxonomy and AI architecture defined, I led the development of the tagging system that enriched the creator portfolio with structured metadata, turning visual files with little or no description into assets with consistent semantic attributes. I also prototyped a React review interface for the tagging workflow, so AI-generated metadata could be inspected and managed.</p>
+    <p>I then connected that metadata to the marketplace's information architecture. Tagged groups of work fed structured landing pages and search filters, giving search engines more meaningful content to index and buyers more ways to discover relevant portfolios.</p>
+    <p>This changed the role of the existing inventory. Instead of a collection of uploaded images, it became a structured catalogue that could generate organic discovery as it grew.</p>
+
+    <h3><span class="num">04</span> Built datasets connecting creator supply with buyer demand</h3>
+    <p>The AI-enriched portfolio was only one side of the opportunity. I also structured the data generated throughout Cherrydeck's branded content workflow, from briefs, primary and secondary selections, purchases and edit requests, and built datasets connecting the visual characteristics of the inventory with actual buyer behaviour.</p>
+    <p>That made it possible to look beyond how many assets existed and ask more commercially useful questions:</p>
+    <ul class="dims">
+      <li>Which visual characteristics appear more often in selected and purchased assets?</li>
+      <li>What types of content do buyers repeatedly request?</li>
+      <li>Which assets are shortlisted but not purchased?</li>
+      <li>What do edit requests reveal about the gap between available work and what brands actually need?</li>
+    </ul>
+    <p>The objective was to understand not only what the marketplace contained, but what the market was responding to.</p>
+
+    <h3><span class="num">05</span> Developed the foundation for marketplace intelligence</h3>
+    <p>I used these datasets as the foundation for a data-intelligence capability for two audiences:</p>
+    <ul class="dims">
+      <li><strong>For brands, understanding buyer preferences:</strong> which visuals were selected and purchased most often, patterns in creative demand, and better-informed briefs.</li>
+      <li><strong>For photographers, finding gaps in their portfolios:</strong> comparing portfolio attributes with real demand to show where their work was underrepresented, which styles or subjects buyers valued, and what they might produce next.</li>
+      <li><strong>Looking ahead, anticipating trends:</strong> combining purchasing history with the visual characteristics of a growing library created a foundation for spotting emerging patterns and predicting future demand.</li>
+    </ul>
+    <p>The longer-term ambition was to move from reporting on past purchases to helping brands and creators anticipate which visual content would become more relevant.</p>
+
+    <h2>Results</h2>
+    <p>The discovery work produced measurable improvements in how the marketplace surfaced and indexed its inventory.</p>
+    <ul class="results">
+      <li><b>500K</b><span>incremental organic views, validated through holdout cohorts</span></li>
+      <li><b>2M+</b><span>creator assets enriched with AI-generated metadata</span></li>
+      <li><b>~35%</b><span>shorter time for buyers to find relevant work</span></li>
+      <li><b>~40%</b><span>fewer taxonomy categories, informed by buyer behaviour</span></li>
+    </ul>
+
+    <h2>Beyond discovery: improving marketplace performance</h2>
+    <p>When core platform KPIs declined by 10%, I investigated the funnel and reframed the problem around lead quality rather than lead volume. I redesigned the enquiry experience, roughly doubling lead-to-project conversion, and with sales, doubled revenue per project.</p>
+    <p>I also automated lead handling with n8n, using AI to qualify leads and trigger same-day outreach, which cut sales response time from five days to one. I replaced ad-hoc data requests with self-service dashboards in Mixpanel and Metabase.</p>
+    <p>Alongside product delivery, I interviewed design and engineering candidates and mentored two designers and a junior associate on product discovery and beta programme management.</p>
+    <p>I worked directly with the CEO and across design, engineering and business operations. I was comfortable getting into technical detail when a problem needed investigating, but I also took responsibility for deciding which problems deserved attention, challenging assumptions and giving people the context to move their work forward.</p>
+
     <h2>What I'd do differently</h2>
-    <p class="quote">Organic views proved reach. Next time I'd connect them to enquiries and bookings from day one, so the business outcome is as clear as the traffic.</p>
+    <p>The discovery work showed that structured metadata could unlock organic reach at scale. But traffic was only part of the opportunity. The marketplace also knew what happened after discovery: which assets were shortlisted, what was purchased and what needed to change before delivery.</p>
+    <p>I'd bring these signals together earlier in one measurement and data architecture, connecting search visibility, buyer preferences, purchasing behaviour and creator supply. That would make it easier to measure the full commercial value of better discovery and to build marketplace intelligence from the same data.</p>
+    <p class="quote">The bigger opportunity wasn't just helping buyers find more images. It was helping brands understand what to commission and photographers understand what the market needs.</p>
+
     <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrypics">CherryPics: from zero to 260 customers</a></div>
   </div>
 </article>
@@ -394,7 +457,7 @@ td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:t
     <h2>Supporting the business beyond the product</h2>
     <p>The transformation also included operational improvements that affected the economics and sustainability of the subscription business. I moved email marketing to Brevo, reassessing the cost structure for a free contact list of 20,000 members, and cleaned up bounced addresses to address deliverability issues. These improvements supported the broader goal of making the product and its supporting operations more sustainable.</p>
 
-    <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrydeck">Cherrydeck: making two million photos findable</a></div>
+    <div class="next"><span class="caps">Next case study</span><a class="title" href="#cherrydeck">Cherrydeck: making two million creative assets searchable</a></div>
   </div>
 </article>
 </main>

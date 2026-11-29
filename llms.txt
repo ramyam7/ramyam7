@@ -22,7 +22,7 @@ Relevant industries: consumer apps, subscription and wellness, creative and medi
 
 ## Why she stands out
 
-- Owns the whole product, not one slice: strategy, discovery, roadmap, delivery, launch and the numbers afterwards. At Cherrydeck she was the only product manager, reporting directly to the CEO, for four years.
+- Owns the whole product, not one slice: strategy, discovery, roadmap, delivery, launch and the numbers afterwards. At Cherrydeck she reported directly to the CEO for four years and owned product across the platform.
 - Proven growth and revenue results: roughly doubled lead-to-project conversion, doubled per-project revenue with sales, and lifted subscription conversion by 30% with the first paywall A/B test.
 - Hands-on with applied AI: chose a production LLM through blind, human-in-the-loop evaluations of 8 model variants across 4 providers, then shipped AI tagging across 2M+ assets.
 - Designs catalogue taxonomy and search: she has structured two catalogues end to end, 2M+ creative assets at Cherrydeck and a subscription catalogue of courses, bundles and pricing tiers at Samin Yoga Plus. In both, one taxonomy and metadata model powers in-app search, filtering and organic SEO, which transfers directly to e-commerce and marketplace catalogues.
@@ -46,7 +46,7 @@ Yoga and wellness subscription platform with 20,000+ member accounts across iOS,
 - Rebuilt a broken registration and subscription flow, and set the roadmap across platform, growth and retention.
 
 ### Senior Product Manager, Cherrydeck (03/2022 to 05/2026, Hamburg, Germany)
-Creative marketplace with 150K+ users; subscription monetisation on top of a B2B business serving brands and agencies. Sole product manager, reporting to the CEO.
+Creative marketplace with 150K+ users; subscription monetisation on top of a B2B business serving brands and agencies. Senior Product Manager, reporting to the CEO.
 - Rebuilt Cherrydeck from a manually run business into an API-driven platform, with automated workflows routing client briefs to creative supply across creator, client and account manager paths.
 - Shipped AI-powered tagging across 2M+ assets, driving +500K organic views validated through holdout cohorts. Selected the production model through blind evaluations of 8 variants across 4 providers (OpenAI, Anthropic, Google, Meta Llama) on a weighted rubric of tag accuracy, SEO reusability and cost per 1,000 assets.
 - Replaced manual lead handling with n8n automations that qualify leads with AI and trigger same-day outreach; sales response time fell from 5 days to 1.
@@ -70,7 +70,7 @@ Consultancy building mobility, SaaS and EdTech products for North American clien
 
 ## Case studies
 
-- [Cherrydeck: Making two million photos findable with AI](https://www.maryinproduct.com/#cherrydeck): blind LLM evaluation, human-in-the-loop tagging, taxonomy redesign and SEO; +500K organic views.
+- [Cherrydeck: Making two million creative assets searchable, and turning marketplace data into intelligence](https://www.maryinproduct.com/#cherrydeck): blind LLM evaluation, human-in-the-loop tagging, taxonomy redesign and SEO; +500K organic views.
 - [CherryPics: Proving people would pay before building the platform](https://www.maryinproduct.com/#cherrypics): concierge MVP, evidence-based pricing and a paywall test; 0 to 260 early customers and +30% conversion.
 - [Samin Yoga Plus: From a video library to a product built for discovery, engagement and growth](https://www.maryinproduct.com/#samin): 12-part platform evaluation with launch gates, 20,000-account migration, taxonomy and discovery architecture, activation and habit features, and SEO for the high-value Teacher Training offer; 76% mobile plays, +73% weekly viewers, 2.5x completed classes.
 
