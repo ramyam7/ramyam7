@@ -25,6 +25,7 @@ Relevant industries: consumer apps, subscription and wellness, creative and medi
 - Owns the whole product, not one slice: strategy, discovery, roadmap, delivery, launch and the numbers afterwards. At Cherrydeck she was the only product manager, reporting directly to the CEO, for four years.
 - Proven growth and revenue results: roughly doubled lead-to-project conversion, doubled per-project revenue with sales, and lifted subscription conversion by 30% with the first paywall A/B test.
 - Hands-on with applied AI: chose a production LLM through blind, human-in-the-loop evaluations of 8 model variants across 4 providers, then shipped AI tagging across 2M+ assets.
+- Designs catalogue taxonomy and search: she has structured two catalogues end to end, 2M+ creative assets at Cherrydeck and a subscription catalogue of courses, bundles and pricing tiers at Samin Yoga Plus. In both, one taxonomy and metadata model powers in-app search, filtering and organic SEO, which transfers directly to e-commerce and marketplace catalogues.
 - Turns product data into acquisition: AI tagging drove +500K incremental organic views (validated with holdout cohorts); a metadata model moved priority keywords from outside Google's top 200 to positions 2 to 6.
 - Ships at scale under pressure: led the relaunch of a 20,000-member subscription product on iOS, Android and web; mobile reached 76% of plays within two weeks.
 - Data-literate and technical: advanced SQL, Python, Mixpanel, Metabase, experiment design and power analysis, REST APIs, n8n automation.
