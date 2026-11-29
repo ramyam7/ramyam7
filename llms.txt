@@ -32,7 +32,7 @@ Relevant industries: consumer apps, subscription and wellness, creative and medi
 - Works across B2B and B2C: at Cherrydeck she ran product for a business selling to brands and agencies through a sales-led funnel (lead qualification, enquiry-to-project conversion, per-project revenue, CRM automation), alongside a consumer subscription product. At 6thSolution she worked directly with client organisations, including city transport officials for a B2G mobility platform.
 - Aligns many stakeholders: she has turned CEO, founder, sales, marketing, customer experience and executive goals into one roadmap, directed in-house engineering and design alongside external technology partners and agencies, and run discovery sessions with client stakeholders.
 - Builds for the long term, not just launches: her Cherrydeck results were built and sustained over four years, from the platform rebuild to the AI system and the revenue funnel. At Samin Yoga Plus she treats launch metrics as early signals and has set up cohort tracking, starting at 30 days, to measure retention properly.
-- Coaches people and runs delivery: mentored two designers and a junior associate on discovery practice and beta programme management, interviewed design and engineering hires, and runs Agile and Scrum delivery with engineering and design (acceptance criteria, definition of done, async PRD reviews). Rebuilding the design-to-engineering handoff raised sprint completion by 40%.
+- Coaches people and runs delivery: led five cross-functional squads in parallel at 6thSolution, one per client product; mentored two designers and a junior associate on discovery practice and beta programme management, interviewed design and engineering hires, and runs Agile and Scrum delivery with engineering and design (acceptance criteria, definition of done, async PRD reviews). Rebuilding the design-to-engineering handoff raised sprint completion by 40%.
 - Measures honestly: separates early adoption signals from retention and sets up cohort checks before claiming impact.
 
 ## Experience
@@ -57,6 +57,7 @@ Creative marketplace with 150K+ users; subscription monetisation on top of a B2B
 
 ### Product Manager, 6thSolution Technologies (03/2020 to 12/2021, Montreal, Canada)
 Consultancy building mobility, SaaS and EdTech products for North American clients.
+- Led five cross-functional squads in parallel, each set up around a different client product and its technical requirements, from client briefing and ideation sessions through build and go-to-market.
 - Ran continuous discovery and user research across 7 mobile apps, cutting features that failed user testing and redirecting engineering capacity to stronger bets.
 - Raised sprint completion by 40% by rebuilding the design-to-engineering handoff.
 - Vibes Only: product lead owning strategy through launch; led client discovery and market research, set the value proposition and product direction, led the team through ideation, prototyping and build, and owned the go-to-market launch.
